@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mi Proyecto Tailwind</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Playfair+Display:wght@600;700&display=swap"
+    rel="stylesheet">
+
+  <style>
+    body {
+      font-family: 'Inter', sans-serif;
+    }
+
+    .font-serif-elegant {
+      font-family: 'Playfair Display', serif;
+    }
+  </style>
+</head>
+
+<body class="bg-red-50 min-h-screen flex flex-col">
+
+  <div class="w-full bg-red-50 py-4 border-b border-red-100 text-center">
+    <h1 class="font-serif-elegant text-sm md:text-base uppercase font-bold text-red-800">
+      Bienvenidos a nuestro restaurante
+    </h1>
+  </div>
+
+  <header class="p-6 w-full flex items-center justify-between max-w-6xl mx-auto">
+    <div class="font-serif-elegant font-bold text-2xl text-red-900">LOGO</div>
+    <nav class="hidden md:flex gap-8 text-stone-600 font-medium text-xs uppercase">
+      <a href="#" class="hover:text-red-700">Inicio</a>
+      <a href="#" class="hover:text-red-700">Categorías</a>
+      <a href="#" class="hover:text-red-700">Testimonios</a>
+      <a href="#" class="hover:text-red-700">Contacto</a>
+    </nav>
+  </header>
+
+  <main class="max-w-5xl mx-auto px-6 py-16 w-full flex items-center justify-center">
+    <div
+      class="grid grid-cols-1 md:grid-cols-5 gap-12 bg-white p-10 md:p-16 rounded-3xl shadow-lg items-center border border-red-100 w-full">
+
+      <div class="md:col-span-3 space-y-4">
+        <h2 class="font-serif-elegant text-4xl md:text-5xl font-bold text-red-900">
+          The Red Roof
+        </h2>
+        <p class="text-stone-500 text-base md:text-lg pt-2">
+          El único restaurante del occidente que ofrece platillos con temática de Snoopy.
+        </p>
+      </div>
+
+      <div class="md:col-span-2 flex md:justify-end w-full">
+        <button
+          class="w-full md:w-auto bg-red-900 hover:bg-red-800 text-white font-medium text-xs uppercase px-10 py-4 rounded-full shadow-md">
+          Reserva Ahora
+        </button>
+      </div>
+
+    </div>
+  </main>
+
+  <section class="w-full py-20 px-6 bg-white border-t border-b border-red-100 text-center">
+    <div class="max-w-6xl mx-auto">
+      <h2 class="font-serif-elegant text-3xl md:text-5xl font-bold text-red-900 mb-12">
+        Categorías de nuestro menú
+      </h2>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+        <div class="rounded-2xl shadow-md p-2 border border-stone-100">
+          <img class="w-full h-72 object-cover rounded-xl"
+            src="https://i1-c.pinimg.com/1200x/55/14/1e/55141ea67de57cc027b638b633d0fa9f.jpg" alt="Categoría 1">
+        </div>
+        <div class="rounded-2xl shadow-md p-2 border border-stone-100">
+          <img class="w-full h-72 object-cover rounded-xl"
+            src="https://i1-c.pinimg.com/736x/57/2f/5f/572f5fe0b8144045d59269b8d1d8d6bb.jpg" alt="Categoría 2">
+        </div>
+        <div class="rounded-2xl shadow-md p-2 border border-stone-100">
+          <img class="w-full h-72 object-cover rounded-xl"
+            src="https://i1-c.pinimg.com/1200x/c5/23/45/c52345e5aebbc160beee309b6ed9106a.jpg" alt="Categoría 3">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="w-full py-20 px-6 bg-red-50 text-center">
+    <div class="max-w-6xl mx-auto">
+      <h2 class="font-serif-elegant text-3xl md:text-5xl font-bold text-red-900 mb-12">
+        Testimonios de nuestros clientes
+      </h2>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+
+        <div
+          class="bg-white rounded-2xl shadow-md p-8 border border-red-100 flex flex-col justify-between items-center">
+          <p class="text-stone-500 italic mb-6 text-sm md:text-base">
+            "¡Me encantó el waffle con la forma de Snoopy! El detalle en la comida es increíble y el sabor supera las
+            expectativas."
+          </p>
+          <div class="flex flex-col items-center gap-2">
+            <img src="https://i1-c.pinimg.com/736x/17/a8/53/17a8534f5f56b8d6a3d7e32a41cf8da9.jpg" alt="Carlos Mendoza"
+              class="w-14 h-14 rounded-full object-cover border-2 border-red-200">
+            <span class="font-bold text-red-900 text-sm">Carlos Mendoza</span>
+          </div>
+        </div>
+
+        <div
+          class="bg-white rounded-2xl shadow-md p-8 border border-red-100 flex flex-col justify-between items-center">
+          <p class="text-stone-500 italic mb-6 text-sm md:text-base">
+            "Un lugar mágico para los que crecimos viendo Peanuts. El ambiente es súper acogedor y la atención es de
+            primera calidad."
+          </p>
+          <div class="flex flex-col items-center gap-2">
+            <img src="https://i1-c.pinimg.com/736x/8e/9e/39/8e9e39b82e95e0527b9da50179b1c36b.jpg" alt="Sofía Castro"
+              class="w-14 h-14 rounded-full object-cover border-2 border-red-200">
+            <span class="font-bold text-red-900 text-sm">Sofía Castro</span>
+          </div>
+        </div>
+
+        <div
+          class="bg-white rounded-2xl shadow-md p-8 border border-red-100 flex flex-col justify-between items-center">
+          <p class="text-stone-500 italic mb-6 text-sm md:text-base">
+            "Las bebidas temáticas no solo se ven hermosas para las fotos, sino que están deliciosas. ¡Se convirtió en
+            mi restaurante favorito!"
+          </p>
+          <div class="flex flex-col items-center gap-2">
+            <img src="https://i1-c.pinimg.com/1200x/14/d7/24/14d724d567c72798ba7871f0f4a311ef.jpg" alt="Alejandro Ruiz"
+              class="w-14 h-14 rounded-full object-cover border-2 border-red-200">
+            <span class="font-bold text-red-900 text-sm">Alejandro Ruiz</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <section class="w-full py-20 px-6 bg-white text-center">
+    <div class="max-w-xl mx-auto">
+      <h2 class="font-serif-elegant text-3xl md:text-5xl font-bold text-red-900 mb-12">
+        Escríbenos
+      </h2>
+
+      <form class="bg-white p-8 md:p-10 rounded-3xl shadow-lg border border-red-100 text-left space-y-6">
+        <div>
+          <label class="block text-xs uppercase font-bold text-red-900 mb-2">Nombre Completo</label>
+          <input type="text" placeholder="Tu nombre"
+            class="w-full bg-stone-50 border border-stone-200 px-4 py-3 rounded-xl focus:outline-none text-stone-700 text-sm">
+        </div>
+
+        <div>
+          <label class="block text-xs uppercase font-bold text-red-900 mb-2">Correo Electrónico</label>
+          <input type="email" placeholder="tu@correo.com"
+            class="w-full bg-stone-50 border border-stone-200 px-4 py-3 rounded-xl focus:outline-none text-stone-700 text-sm">
+        </div>
+
+        <div>
+          <label class="block text-xs uppercase font-bold text-red-900 mb-2">Mensaje</label>
+          <textarea rows="4" placeholder="¿En qué podemos ayudarte?"
+            class="w-full bg-stone-50 border border-stone-200 px-4 py-3 rounded-xl focus:outline-none text-stone-700 text-sm"></textarea>
+        </div>
+
+        <button type="submit"
+          class="w-full bg-red-900 hover:bg-red-800 text-white font-medium text-xs uppercase py-4 rounded-full shadow-md text-center">
+          Enviar Mensaje
+        </button>
+      </form>
+    </div>
+  </section>
+
+  <footer class="w-full bg-red-900 text-red-100 text-center py-12 px-6">
+    <div class="max-w-6xl mx-auto space-y-4">
+
+      <p class="font-serif-elegant font-bold text-2xl text-white">The Red Roof</p>
+
+      <p class="text-xs uppercase font-medium text-red-200">
+        Chelsea Rodriguez-Owner & CEO
+      </p>
+
+      <div class="w-full h-0.5 bg-red-800 max-w-xs mx-auto my-2"></div>
+
+      <p class="text-xs text-red-300">
+        ⓒ 2026 The Red Roof. Todos los derechos reservados.
+      </p>
+
+    </div>
+  </footer>
+
+</body>
+
+</html>
